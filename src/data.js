@@ -19,25 +19,20 @@ export const serviceGroups = [
     title: 'Nail art',
     items: [
       {
-        title: 'Simple, single-colour',
-        description: 'Dots, stripes, simple French tips.',
+        title: 'Basic, single-colour',
+        description: 'Dots, stripes, simple French tips, Chrome Finish.',
         price: '₹35 / nail',
       },
       {
-        title: 'Complicated, multi-colour',
-        description: 'Designs combining multiple colours and patterns.',
-        price: '₹45 / nail',
+        title: 'Complex, Multi-colour',
+        description: 'Cat-eye effect, Flowers, Glitters Marbles, 3D-Art, Isolated Chrome',
+        price: '₹55 / nail',
       },
-    ],
-  },
-  {
-    title: 'Embellishments',
-    items: [
       {
         title: 'Rhinestones',
         description: 'Charged per nail that receives rhinestones.',
-        price: '₹30 / nail',
-      },
+        price: '₹40 / nail',
+      }
     ],
   },
   {
